@@ -1,6 +1,7 @@
 body {
   font-family: "Roboto";
   color: #434455;
+  margin: 0;
 }
 
 .link {
@@ -10,16 +11,32 @@ body {
 .list {
   list-style: none;
 }
+img {
+  display: block;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+ul,
+ol {
+  margin-top: 0;
+  margin-bottom: 0;
+  padding-left: 0;
+}
+
 /*---------------------------HEADER--------------------------*/
 
 .logo-page {
   color: #4d5ae5;
   font-family: "Raleway";
-  font-weight: 700;
+  font-weight: 800;
   font-size: 18px;
   line-height: 1.17;
   letter-spacing: 3%;
-  vertical-align: middle;
   text-transform: uppercase;
 }
 
@@ -92,3 +109,63 @@ body {
 }
 
 /*-----------------------------------------------------*/
+
+/*-----------------------FEATURE------------------------*/
+.feature-title {
+  font-family: Roboto;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 2%;
+  color: #2e2f42;
+}
+
+.sub-text-feture {
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 2%;
+  color: #434455;
+}
+
+/*-----------------------------------------------------*/
+
+/*-------------------------TEAM------------------------*/
+
+.team-title {
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 36px;
+  leading-trim: NONE;
+  line-height: 1.2;
+  letter-spacing: 2%;
+  text-align: center;
+  color: #2e2f42;
+}
+
+.team {
+  background-color: #f4f4fd;
+}
+.items-title {
+  font-family: Roboto;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  leading-trim: NONE;
+  line-height: 1.2;
+  letter-spacing: 2%;
+  text-align: center;
+  color: #2e2f42;
+}
+
+.sub-text-team {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  leading-trim: NONE;
+  line-height: 1.5px;
+  letter-spacing: 2%;
+  text-align: center;
+  color: #434455;
+}

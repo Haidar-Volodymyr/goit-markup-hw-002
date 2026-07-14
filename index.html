@@ -14,50 +14,72 @@
     />
   </head>
   <body>
-    <header>
-      <nav>
-        <a class="logo-page" href="/index.html"
+    <!--------------------------HEADER------------------->
+    <header class="header-page">
+      <nav class="navigatior-page">
+        <a class="link logo-page" href="/index.html"
           >Web<span class="text-logo">Studio</span></a
         >
-        <ul class="header-list">
-          <li class="list-header-items"><a href="">Studio</a></li>
-          <li><a href="">Portfolio</a></li>
-          <li><a href="">Contacts</a></li>
+        <ul class="menu list">
+          <li class="menu-items">
+            <a class="link menu-link" href="/index.html">Studio</a>
+          </li>
+          <li class="menu-items">
+            <a class="link menu-link" href="">Portfolio</a>
+          </li>
+          <li class="menu-items">
+            <a class="link menu-link" href="">Contacts</a>
+          </li>
         </ul>
       </nav>
-      <ul class="list-adress">
-        <li>info@devstudio.com</li>
-        <li>+11 (000) 111-11-11</li>
-      </ul>
-    </header>
-    <main>
-      <section>
-        <h1>Effective Solutions for Your Business</h1>
-        <button type="button">Order Service</button>
-      </section>
-      <section>
-        <ul>
+      <address class="contact">
+        <ul class="list">
           <li>
-            <h2>Strategy</h2>
+            <a class="link contact-items">info@devstudio.com</a>
+          </li>
+          <li>
+            <a class="link contact-items">+11 (000) 111-11-11</a>
+          </li>
+        </ul>
+      </address>
+    </header>
+    <!--------------------------------------------------------->
+
+    <main>
+      <!----------------------HERO----------------------------->
+      <section class="hero">
+        <h1 class="main-title">Effective Solutions for Your Business</h1>
+        <button class="btn-hero" type="button">Order Service</button>
+      </section>
+      <!------------------------------------------------------->
+
+      <!-------------------------------------------------------->
+      <section>
+        <h2 class="feature" hidden>Feature</h2>
+        <ul class="list">
+          <li>
+            <h3>Strategy</h3>
             <p>
               Our goal is to identify the business problem to walk away with the
               perfect and creative solution.
             </p>
           </li>
           <li>
-            <h2>Punctuality</h2>
+            <h3>Punctuality</h3>
             <p>
               Bring the key message to the brand's audience for the best price
               within the shortest possible time.
             </p>
           </li>
-          <li><h2>Diligence</h2></li>
+          <li>
+            <h3>Diligence</h3>
+          </li>
           <p>
             Research and confirm brands with the strongest digital growth
             opportunities and minimize risk.
           </p>
           <li>
-            <h2>Technologies</h2>
+            <h3>Technologies</h3>
             <p>
               Design practice focused on digital experiences. We bring forth a
               deep passion for problem-solving.
@@ -67,7 +89,7 @@
       </section>
       <section>
         <h2>Our Team</h2>
-        <ul>
+        <ul class="list">
           <li>
             <img src="/images/mark-guerrero.jpg" alt="worker" width="264" />
             <h4>Mark Guerrero</h4>
@@ -92,7 +114,7 @@
       </section>
       <section>
         <h2>Our Portfolio</h2>
-        <ul>
+        <ul class="list">
           <li>
             <img src="/images/img.jpg" alt="pictures" width="360px" />
             <h4>Banking App</h4>
@@ -127,7 +149,9 @@
       </section>
     </main>
     <footer>
-      <a href="">Web Studio</a>
+      <a class="link logo-page" href="/index.html"
+        >Web<span class="text-logo">Studio</span></a
+      >
       <p>
         Increase the flow of customers and sales for your business with digital
         marketing & growth solutions.

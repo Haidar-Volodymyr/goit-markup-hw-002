@@ -169,3 +169,67 @@ ol {
   text-align: center;
   color: #434455;
 }
+
+/*------------------------------------------*/
+
+/*-------------PORTFOLIO--------------------*/
+
+.portfolio-title {
+  font-family: Roboto;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 36px;
+  line-height: 1.2;
+  letter-spacing: 2%;
+  text-align: center;
+  color: #2e2f42;
+}
+
+.list-title-portfolio {
+  font-family: Roboto;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 2%;
+  color: #2e2f42;
+}
+
+.sub-text-portfolio {
+  font-family: Roboto;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 2%;
+  color: #434455;
+}
+
+/*-------------------------------------*/
+
+/*------------Footer-------------------*/
+
+.bottom {
+  background-color: #2e2f42;
+}
+
+.text-logo-footer {
+  font-family: Raleway;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.2;
+  letter-spacing: 3%;
+  text-transform: uppercase;
+  color: #f4f4fd;
+}
+
+.text-footer {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 2%;
+  color: #f4f4fd;
+}
+
+/*--------------------------------------+/

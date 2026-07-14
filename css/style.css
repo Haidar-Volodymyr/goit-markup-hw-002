@@ -1,5 +1,5 @@
 body {
-  font-family: "Roboto";
+  font-family: "Roboto" ;
   color: #434455;
   margin: 0;
 }
@@ -36,7 +36,7 @@ ol {
   font-weight: 800;
   font-size: 18px;
   line-height: 1.17;
-  letter-spacing: 3%;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
 }
 
@@ -52,28 +52,40 @@ ol {
 }
 
 .menu-link {
-  font-family: Roboto;
   font-weight: 500;
-  font-style: Medium;
   font-size: 16px;
   line-height: 1.5;
-  letter-spacing: 2%;
+  letter-spacing: 0.02em;
   color: #2e2f42;
+}
+
+.menu-link:hover 
+{
+  color: #404BBF;
+}
+.menu-link:focus{
+   color: #404BBF;
 }
 
 .contact {
   font-style: normal;
 }
 
+.contact-items:hover{
+  color: #404BBF;
+
+}
+
+.contact-items:focus{
+color: #404BBF;
+}
+
 .contact-items {
-  font-family: Roboto;
-  font-weight: 400;
-  font-style: Regular;
   font-size: 16px;
-  leading-trim: NONE;
   line-height: 1.5;
-  letter-spacing: 2%;
-  color: #434455;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  color: #2e2f42;
 }
 
 /*------------------------------------------------------*/
@@ -85,46 +97,48 @@ ol {
 }
 
 .main-title {
-  font-family: Roboto;
   font-weight: 700;
-  font-style: Bold;
   font-size: 56px;
-  leading-trim: NONE;
   line-height: 60px;
-  letter-spacing: 2%;
+  letter-spacing: 0.02em;
   text-align: center;
   color: #ffffff;
+}
+
+.btn-hero:hover{
+  background-color: #404BBF;
+}
+
+.btn-hero:focus{
+  background-color: #404BBF;
 }
 
 .btn-hero {
   background-color: #4d5ae5;
   color: #ffffff;
-  font-family: Roboto;
   font-weight: 500;
-  font-style: Medium;
   font-size: 16px;
   line-height: 1.5;
-  letter-spacing: 4%;
+  letter-spacing: 0.04em;
   vertical-align: middle;
+  cursor: pointer;
 }
 
 /*-----------------------------------------------------*/
 
 /*-----------------------FEATURE------------------------*/
 .feature-title {
-  font-family: Roboto;
   font-weight: 500;
   font-size: 20px;
   line-height: 1.2;
-  letter-spacing: 2%;
+  letter-spacing: 0.02em;
   color: #2e2f42;
 }
 
 .sub-text-feture {
   font-size: 16px;
   line-height: 1.5;
-  letter-spacing: 2%;
-  color: #434455;
+  letter-spacing: 0.02em;
 }
 
 /*-----------------------------------------------------*/
@@ -132,13 +146,10 @@ ol {
 /*-------------------------TEAM------------------------*/
 
 .team-title {
-  font-family: Roboto;
   font-weight: 700;
-  font-style: Bold;
   font-size: 36px;
-  leading-trim: NONE;
   line-height: 1.2;
-  letter-spacing: 2%;
+  letter-spacing: 0.02em;
   text-align: center;
   color: #2e2f42;
 }
@@ -147,27 +158,19 @@ ol {
   background-color: #f4f4fd;
 }
 .items-title {
-  font-family: Roboto;
   font-weight: 500;
-  font-style: Medium;
   font-size: 20px;
-  leading-trim: NONE;
   line-height: 1.2;
-  letter-spacing: 2%;
+  letter-spacing: 0.02em;
   text-align: center;
   color: #2e2f42;
 }
 
 .sub-text-team {
-  font-family: Roboto;
-  font-weight: 400;
-  font-style: Regular;
   font-size: 16px;
-  leading-trim: NONE;
   line-height: 1.5px;
-  letter-spacing: 2%;
+  letter-spacing: 0.02em;
   text-align: center;
-  color: #434455;
 }
 
 /*------------------------------------------*/
@@ -175,34 +178,26 @@ ol {
 /*-------------PORTFOLIO--------------------*/
 
 .portfolio-title {
-  font-family: Roboto;
   font-weight: 700;
-  font-style: Bold;
   font-size: 36px;
   line-height: 1.2;
-  letter-spacing: 2%;
+  letter-spacing: 0.02em;
   text-align: center;
   color: #2e2f42;
 }
 
 .list-title-portfolio {
-  font-family: Roboto;
   font-weight: 500;
-  font-style: Medium;
   font-size: 20px;
   line-height: 1.2;
-  letter-spacing: 2%;
+  letter-spacing: 0.02em;
   color: #2e2f42;
 }
 
 .sub-text-portfolio {
-  font-family: Roboto;
-  font-weight: 400;
-  font-style: Regular;
   font-size: 16px;
   line-height: 1.5;
-  letter-spacing: 2%;
-  color: #434455;
+  letter-spacing: 0.02em;
 }
 
 /*-------------------------------------*/
@@ -218,17 +213,15 @@ ol {
   font-weight: 700;
   font-size: 18px;
   line-height: 1.2;
-  letter-spacing: 3%;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
   color: #f4f4fd;
 }
 
 .text-footer {
-  font-family: Roboto;
-  font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
-  letter-spacing: 2%;
+  letter-spacing: 0.02em;
   color: #f4f4fd;
 }
 
